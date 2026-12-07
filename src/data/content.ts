@@ -87,4 +87,14 @@ export const videos: Video[] = [
         aid: '117137733655397',
         cid: '41152876511'
     },
+    {
+        type: 'video',
+        title: 'GPU驱动骨骼植被管线 GPU-Driven Foliage Pipeline',
+        category: 'Rendering / Foliage',
+        tags: ['UE', 'ComputeShader', 'PCG', 'Plugin'],
+        date: '2026-12-06',
+        bvid: 'BV1rFCwzAEjf',
+        aid: '117734666935914',
+        cid: '44204297814'
+    },
 ];
